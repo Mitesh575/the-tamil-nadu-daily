@@ -1,0 +1,11 @@
+node_modules/
+dist/
+.venv-tts/
+.tts-models/
+.playwright-mcp/
+.env
+.env.*
+*.log
+*.png
+.DS_Store
+Thumbs.db
